@@ -1,0 +1,59 @@
+# OS & Editor files
+.DS_Store
+*.swp
+*.swo
+*~
+tags
+.vscode/
+.idea/
+
+# Python
+*.pyc
+*.pyo
+*.egg-info
+__pycache__
+*.egg
+.eggs/
+dist/
+build/
+*.whl
+
+# Node / Frontend
+node_modules/
+frontend/dev-dist/
+frontend/dist/
+frontend/release/
+frontend/dist-electron/
+.yarn/cache/
+.yarn/unplugged/
+
+# Frappe build artifacts
+xpos/public/dist/
+xpos/public/xpos/
+xpos/public/node_modules/
+xpos/www/xpos.html
+
+# Environment & Secrets — NEVER commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.cert
+*.p12
+
+# Credentials & config that may contain secrets
+secrets.json
+site_config.json
+common_site_config.json
+
+# Logs
+*.log
+logs/
+
+# Test / coverage artifacts
+.coverage
+htmlcov/
+.pytest_cache/
+coverage/
+xpos/public/node_modules
